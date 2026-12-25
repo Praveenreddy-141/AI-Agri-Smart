@@ -65,3 +65,21 @@ GitHub: [Praveenreddy-141](https://github.com/Praveenreddy-141)
 ---
 
 *This project represents my practical learning and interest in combining mobile development, backend programming and Artificial Intelligence to solve real-world problems in agriculture.*
+
+## Backend Setup
+
+The backend uses Python and FastAPI.
+
+### Install dependencies
+
+Open PowerShell inside the backend folder:
+
+pip install -r requirements.txt
+
+### Run the backend
+
+uvicorn main:app --reload
+
+### API Documentation
+
+http://127.0.0.1:8000/docs
