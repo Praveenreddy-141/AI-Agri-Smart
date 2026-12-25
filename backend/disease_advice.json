@@ -1,0 +1,423 @@
+
+{
+  "Cashew leaf miner": {
+    "crop": "Cashew",
+    "type": "pest",
+    "disease_name": "Cashew Leaf Miner",
+    "symptoms": ["Leaf mines or tunnels", "Discoloured leaf patches", "Damaged leaf tissue"],
+    "causes": "Leaf-mining insect larvae feeding inside leaf tissue.",
+    "organic_management": ["Remove severely mined leaves where practical", "Maintain field sanitation", "Monitor young leaves regularly"],
+    "recommended_treatment": ["Identify the pest before selecting a control measure", "Consult local agricultural experts for approved pest management"],
+    "prevention": ["Inspect new growth", "Maintain orchard hygiene", "Use integrated pest management"]
+  },
+  "Cashew red rust": {
+    "crop": "Cashew",
+    "type": "disease",
+    "disease_name": "Cashew Red Rust",
+    "symptoms": ["Orange or reddish patches", "Rust-like growth on leaf surfaces", "Affected leaves may deteriorate"],
+    "causes": "Algal disease commonly associated with Cephaleuros species.",
+    "organic_management": ["Prune severely affected material when appropriate", "Improve canopy airflow", "Maintain orchard sanitation"],
+    "recommended_treatment": ["Confirm the diagnosis before treatment", "Follow locally approved plant protection recommendations"],
+    "prevention": ["Maintain suitable tree spacing", "Avoid excessive canopy moisture", "Inspect trees regularly"]
+  },
+  "Cassava brown spot": {
+    "crop": "Cassava",
+    "type": "disease",
+    "disease_name": "Cassava Brown Spot",
+    "symptoms": ["Brown leaf spots", "Yellowing around lesions", "Premature leaf drying"],
+    "causes": "Fungal leaf disease associated with Cercospora species.",
+    "organic_management": ["Remove infected crop debris", "Maintain field sanitation", "Avoid prolonged leaf wetness"],
+    "recommended_treatment": ["Use locally approved disease-management products only after diagnosis"],
+    "prevention": ["Use healthy planting cuttings", "Grow resistant varieties where available", "Inspect crops regularly"]
+  },
+  "Cassava mosaic": {
+    "crop": "Cassava",
+    "type": "disease",
+    "disease_name": "Cassava Mosaic Disease",
+    "symptoms": ["Yellow and green mosaic patterns", "Leaf distortion", "Stunted growth"],
+    "causes": "Viral disease transmitted by whiteflies and infected planting material.",
+    "organic_management": ["Remove infected plants according to local extension guidance", "Monitor whiteflies", "Maintain field sanitation"],
+    "recommended_treatment": ["There is no curative treatment for virus-infected plants", "Use integrated whitefly management"],
+    "prevention": ["Use virus-free cuttings", "Plant resistant varieties where available", "Inspect planting material"]
+  },
+  "Chili Healthy Leaf": {
+    "crop": "Chilli",
+    "type": "healthy",
+    "disease_name": "Healthy Chilli Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Continue regular crop monitoring", "Maintain balanced nutrition", "Provide suitable irrigation"],
+    "prevention": ["Inspect leaves regularly", "Use healthy planting material"]
+  },
+  "Chilli Nutrition Deficiency": {
+    "crop": "Chilli",
+    "type": "nutritional_problem",
+    "disease_name": "Chilli Nutrient Deficiency",
+    "symptoms": ["Leaf yellowing", "Poor plant growth", "Leaf discoloration"],
+    "causes": "Possible nutrient deficiency or soil nutrient imbalance.",
+    "organic_management": ["Use well-decomposed organic manure", "Maintain soil organic matter"],
+    "recommended_treatment": ["Conduct a soil test", "Apply nutrients according to soil-test results", "Avoid guessing fertilizer quantities"],
+    "prevention": ["Maintain balanced soil fertility", "Monitor crop growth", "Avoid excessive fertilizer application"]
+  },
+  "Chilli White spot": {
+    "crop": "Chilli",
+    "type": "disease",
+    "disease_name": "Chilli White Spot",
+    "symptoms": ["White or pale spots on leaves", "Leaf discoloration", "Possible leaf damage"],
+    "causes": "Exact cause requires field diagnosis.",
+    "organic_management": ["Remove severely affected leaves where appropriate", "Maintain field sanitation", "Improve airflow"],
+    "recommended_treatment": ["Confirm whether the problem is fungal, bacterial or environmental before treatment", "Follow local agricultural recommendations"],
+    "prevention": ["Use healthy planting material", "Inspect leaves regularly", "Maintain suitable plant spacing"]
+  },
+  "Citrus Black spot": {
+    "crop": "Citrus",
+    "type": "disease",
+    "disease_name": "Citrus Black Spot",
+    "symptoms": ["Dark spots on leaves", "Fruit lesions", "Possible premature fruit drop"],
+    "causes": "Fungal disease caused by Phyllosticta citricarpa.",
+    "organic_management": ["Remove fallen infected fruit and leaves", "Maintain orchard sanitation", "Prune overcrowded branches"],
+    "recommended_treatment": ["Consult a horticulture expert for approved fungicide recommendations", "Follow product label instructions"],
+    "prevention": ["Use disease-free planting material", "Inspect trees regularly", "Maintain orchard hygiene"]
+  },
+  "Citrus Healthy": {
+    "crop": "Citrus",
+    "type": "healthy",
+    "disease_name": "Healthy Citrus Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Continue regular orchard monitoring", "Maintain balanced nutrition", "Provide suitable irrigation"],
+    "prevention": ["Inspect leaves and fruits regularly", "Maintain orchard sanitation"]
+  },
+  "Citrus canker": {
+    "crop": "Citrus",
+    "type": "disease",
+    "disease_name": "Citrus Canker",
+    "symptoms": ["Raised corky leaf lesions", "Brown spots with yellow halos", "Lesions on stems and fruits", "Possible leaf and fruit drop"],
+    "causes": "Bacterial disease caused by Xanthomonas citri.",
+    "organic_management": ["Remove heavily infected material according to local guidance", "Disinfect pruning tools", "Avoid handling wet plants", "Maintain orchard sanitation"],
+    "recommended_treatment": ["Consult an agricultural expert about locally approved copper-based protective treatments", "Follow product label precautions"],
+    "prevention": ["Use disease-free nursery plants", "Inspect plants regularly", "Avoid moving infected plant material", "Use suitable wind protection where practical"]
+  },
+  "Cotton Bacterial Blight": {
+    "crop": "Cotton",
+    "type": "disease",
+    "disease_name": "Cotton Bacterial Blight",
+    "symptoms": ["Angular leaf spots", "Dark lesions along veins", "Possible stem and boll infection"],
+    "causes": "Bacterial disease associated with Xanthomonas citri pv. malvacearum.",
+    "organic_management": ["Remove infected crop residues", "Maintain field sanitation", "Avoid unnecessary movement through wet crops"],
+    "recommended_treatment": ["Use resistant varieties where available", "Consult local experts for management recommendations"],
+    "prevention": ["Use healthy certified seed", "Follow crop rotation guidance", "Inspect crops regularly"]
+  },
+  "Cotton Curl Virus": {
+    "crop": "Cotton",
+    "type": "disease",
+    "disease_name": "Cotton Leaf Curl Disease",
+    "symptoms": ["Upward or downward leaf curling", "Vein thickening", "Leaf-like enations", "Stunted growth"],
+    "causes": "Viral disease transmitted mainly by whiteflies.",
+    "organic_management": ["Remove infected plants according to local guidance", "Monitor whitefly populations", "Maintain field sanitation"],
+    "recommended_treatment": ["There is no curative treatment for infected plants", "Use integrated whitefly management"],
+    "prevention": ["Plant resistant varieties where available", "Use healthy seed", "Monitor whiteflies from early crop stages"]
+  },
+  "Cotton Healthy Leaf": {
+    "crop": "Cotton",
+    "type": "healthy",
+    "disease_name": "Healthy Cotton Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced crop nutrition", "Monitor insect populations", "Provide appropriate irrigation"],
+    "prevention": ["Inspect plants regularly", "Maintain field sanitation"]
+  },
+  "Grape___Black_rot": {
+    "crop": "Grape",
+    "type": "disease",
+    "disease_name": "Grape Black Rot",
+    "symptoms": ["Brown leaf lesions", "Dark spots on berries", "Shrivelled or mummified fruit"],
+    "causes": "Fungal disease caused by Guignardia bidwellii.",
+    "organic_management": ["Remove mummified berries", "Remove infected plant debris", "Improve canopy airflow"],
+    "recommended_treatment": ["Consult local viticulture experts for approved fungicide schedules", "Follow product label directions"],
+    "prevention": ["Use suitable pruning practices", "Maintain vineyard sanitation", "Monitor during humid weather"]
+  },
+  "Grape___Leaf_blight": {
+    "crop": "Grape",
+    "type": "disease",
+    "disease_name": "Grape Leaf Blight",
+    "symptoms": ["Brown leaf patches", "Drying leaf tissue", "Possible premature leaf fall"],
+    "causes": "Leaf blight can have fungal or other causes; confirmation is required.",
+    "organic_management": ["Remove severely affected fallen leaves", "Improve canopy airflow", "Avoid prolonged leaf wetness"],
+    "recommended_treatment": ["Confirm the causal organism before choosing a fungicide"],
+    "prevention": ["Maintain vineyard sanitation", "Use healthy planting material", "Monitor leaves regularly"]
+  },
+  "Grape___healthy": {
+    "crop": "Grape",
+    "type": "healthy",
+    "disease_name": "Healthy Grape Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Monitor vines regularly", "Provide appropriate irrigation"],
+    "prevention": ["Maintain vineyard hygiene", "Prune appropriately"]
+  },
+  "Ground healthy leaf": {
+    "crop": "Groundnut",
+    "type": "healthy",
+    "disease_name": "Healthy Groundnut Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Continue crop monitoring", "Maintain balanced nutrition", "Avoid waterlogging"],
+    "prevention": ["Use healthy seed", "Maintain field sanitation"]
+  },
+  "Ground late leaf spot": {
+    "crop": "Groundnut",
+    "type": "disease",
+    "disease_name": "Groundnut Late Leaf Spot",
+    "symptoms": ["Dark brown leaf spots", "Lesions on lower leaf surfaces", "Premature defoliation"],
+    "causes": "Fungal disease caused by Nothopassalora personata.",
+    "organic_management": ["Remove infected crop debris after harvest", "Follow suitable crop rotation", "Monitor lower leaves"],
+    "recommended_treatment": ["Consult local agricultural experts for approved fungicide recommendations"],
+    "prevention": ["Use recommended varieties", "Maintain crop rotation", "Inspect crops regularly"]
+  },
+  "Ground nutrition deficiency": {
+    "crop": "Groundnut",
+    "type": "nutritional_problem",
+    "disease_name": "Groundnut Nutrient Deficiency",
+    "symptoms": ["Leaf yellowing", "Poor plant growth", "Possible nutrient-related discoloration"],
+    "causes": "Possible nutrient imbalance, including deficiencies that require soil diagnosis.",
+    "organic_management": ["Maintain soil organic matter", "Use suitable organic manure"],
+    "recommended_treatment": ["Conduct soil testing", "Check soil pH and nutrient availability", "Apply recommended nutrients based on test results"],
+    "prevention": ["Follow balanced fertilization", "Use suitable crop nutrition practices"]
+  },
+  "Maize leaf spot": {
+    "crop": "Maize",
+    "type": "disease",
+    "disease_name": "Maize Leaf Spot",
+    "symptoms": ["Brown or grey leaf lesions", "Spots that may enlarge", "Leaf drying in severe cases"],
+    "causes": "Several fungal pathogens can cause maize leaf spot; exact identification is required.",
+    "organic_management": ["Remove crop residues where practical", "Follow crop rotation", "Maintain field sanitation"],
+    "recommended_treatment": ["Confirm the disease before selecting a fungicide", "Use locally approved recommendations"],
+    "prevention": ["Grow resistant hybrids where available", "Use healthy seed", "Monitor leaves regularly"]
+  },
+  "Maize streak virus": {
+    "crop": "Maize",
+    "type": "disease",
+    "disease_name": "Maize Streak Disease",
+    "symptoms": ["Yellow streaks along leaf veins", "Stunted growth", "Reduced plant vigour"],
+    "causes": "Viral disease transmitted by leafhoppers.",
+    "organic_management": ["Monitor leafhopper populations", "Remove infected plants according to local guidance", "Maintain field sanitation"],
+    "recommended_treatment": ["There is no curative treatment for virus-infected plants", "Use integrated vector management"],
+    "prevention": ["Use resistant varieties where available", "Plant healthy seed", "Monitor insect vectors"]
+  },
+  "Papaya BacterialSpot": {
+    "crop": "Papaya",
+    "type": "disease",
+    "disease_name": "Papaya Bacterial Spot",
+    "symptoms": ["Water-soaked leaf spots", "Dark lesions", "Possible leaf and fruit damage"],
+    "causes": "Possible bacterial infection; laboratory or field confirmation may be required.",
+    "organic_management": ["Remove severely infected plant material", "Avoid working with wet plants", "Disinfect tools"],
+    "recommended_treatment": ["Confirm bacterial infection before selecting a treatment", "Consult local horticulture experts"],
+    "prevention": ["Use healthy seedlings", "Avoid overhead irrigation where practical", "Maintain field sanitation"]
+  },
+  "Papaya Healthy": {
+    "crop": "Papaya",
+    "type": "healthy",
+    "disease_name": "Healthy Papaya Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Provide suitable irrigation", "Monitor plants regularly"],
+    "prevention": ["Use healthy seedlings", "Maintain orchard sanitation"]
+  },
+  "Papaya RingSpot": {
+    "crop": "Papaya",
+    "type": "disease",
+    "disease_name": "Papaya Ringspot Disease",
+    "symptoms": ["Mosaic leaf patterns", "Leaf distortion", "Ring-shaped fruit markings", "Stunted growth"],
+    "causes": "Viral disease caused by Papaya ringspot virus.",
+    "organic_management": ["Remove infected plants according to local extension advice", "Monitor aphid vectors", "Maintain field hygiene"],
+    "recommended_treatment": ["There is no curative treatment for infected plants", "Use integrated vector management"],
+    "prevention": ["Use healthy seedlings", "Grow tolerant varieties where available", "Control weeds that may host vectors"]
+  },
+  "Potato Early_Blight": {
+    "crop": "Potato",
+    "type": "disease",
+    "disease_name": "Potato Early Blight",
+    "symptoms": ["Brown circular leaf spots", "Concentric ring patterns", "Yellowing around lesions"],
+    "causes": "Fungal disease caused by Alternaria solani.",
+    "organic_management": ["Remove infected crop debris", "Maintain suitable plant spacing", "Avoid prolonged leaf wetness"],
+    "recommended_treatment": ["Consult local experts for approved fungicide recommendations"],
+    "prevention": ["Use healthy seed tubers", "Follow crop rotation", "Maintain balanced plant nutrition"]
+  },
+  "Potato Healthy": {
+    "crop": "Potato",
+    "type": "healthy",
+    "disease_name": "Healthy Potato Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced crop nutrition", "Monitor plants regularly", "Avoid waterlogging"],
+    "prevention": ["Use healthy seed tubers", "Maintain field sanitation"]
+  },
+  "Potato Late_Blight": {
+    "crop": "Potato",
+    "type": "disease",
+    "disease_name": "Potato Late Blight",
+    "symptoms": ["Water-soaked leaf lesions", "Rapidly spreading brown patches", "White growth under leaves in humid conditions"],
+    "causes": "Disease caused by the oomycete Phytophthora infestans.",
+    "organic_management": ["Remove infected plant material safely", "Avoid overhead irrigation where practical", "Monitor crops during humid weather"],
+    "recommended_treatment": ["Seek prompt local agricultural advice because late blight can spread rapidly", "Use only locally approved products"],
+    "prevention": ["Use healthy seed tubers", "Grow resistant varieties where available", "Monitor weather and crop conditions"]
+  },
+  "Rice___Brown_Spot": {
+    "crop": "Rice",
+    "type": "disease",
+    "disease_name": "Rice Brown Spot",
+    "symptoms": ["Brown oval leaf spots", "Yellow halos around lesions", "Possible grain discoloration"],
+    "causes": "Fungal disease caused by Bipolaris oryzae.",
+    "organic_management": ["Remove or manage infected residues", "Maintain balanced crop nutrition", "Use good field sanitation"],
+    "recommended_treatment": ["Consult rice extension experts for locally approved fungicide recommendations"],
+    "prevention": ["Use healthy certified seed", "Maintain soil fertility", "Follow recommended crop management"]
+  },
+  "Rice___Healthy": {
+    "crop": "Rice",
+    "type": "healthy",
+    "disease_name": "Healthy Rice Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain suitable water management", "Follow balanced fertilizer recommendations", "Inspect fields regularly"],
+    "prevention": ["Use healthy seed", "Maintain field sanitation"]
+  },
+  "Rice___Leaf_Blast": {
+    "crop": "Rice",
+    "type": "disease",
+    "disease_name": "Rice Leaf Blast",
+    "symptoms": ["Spindle-shaped leaf lesions", "Grey centres with dark margins", "Possible neck and panicle infection"],
+    "causes": "Fungal disease caused by Magnaporthe oryzae.",
+    "organic_management": ["Avoid excessive nitrogen application", "Remove infected residues where practical", "Maintain balanced crop nutrition"],
+    "recommended_treatment": ["Consult local rice specialists for approved blast management recommendations"],
+    "prevention": ["Grow resistant varieties where available", "Use healthy seed", "Monitor crops during favourable disease weather"]
+  },
+  "Soyabean Caterpillar": {
+    "crop": "Soybean",
+    "type": "pest",
+    "disease_name": "Soybean Caterpillar Damage",
+    "symptoms": ["Leaf feeding holes", "Chewed leaf margins", "Possible severe defoliation"],
+    "causes": "Caterpillar larvae feeding on soybean foliage.",
+    "organic_management": ["Monitor larvae and eggs", "Hand-pick caterpillars where practical", "Encourage natural enemies"],
+    "recommended_treatment": ["Use integrated pest management", "Select locally approved control measures only when monitoring indicates a need"],
+    "prevention": ["Inspect crops regularly", "Maintain field sanitation", "Monitor pest populations"]
+  },
+  "Soyabean Diabrotica speciosa": {
+    "crop": "Soybean",
+    "type": "pest",
+    "disease_name": "Diabrotica speciosa Beetle Damage",
+    "symptoms": ["Leaf feeding holes", "Skeletonised leaf tissue", "Possible damage to young plants"],
+    "causes": "Feeding by Diabrotica speciosa beetles.",
+    "organic_management": ["Monitor beetle populations", "Encourage natural predators", "Remove heavily damaged plant debris where practical"],
+    "recommended_treatment": ["Confirm pest identity and population before choosing control measures", "Follow local integrated pest management guidance"],
+    "prevention": ["Inspect crops frequently", "Use appropriate crop rotation", "Maintain field sanitation"]
+  },
+  "Soyabean Healthy": {
+    "crop": "Soybean",
+    "type": "healthy",
+    "disease_name": "Healthy Soybean Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Monitor insect populations", "Provide appropriate irrigation"],
+    "prevention": ["Use healthy seed", "Inspect crops regularly"]
+  },
+  "Sugarcane Brown Spot": {
+    "crop": "Sugarcane",
+    "type": "disease",
+    "disease_name": "Sugarcane Brown Spot",
+    "symptoms": ["Brown leaf spots", "Lesions that may enlarge", "Possible leaf drying"],
+    "causes": "Fungal leaf disease; exact pathogen should be confirmed.",
+    "organic_management": ["Remove infected residues where practical", "Maintain field sanitation", "Monitor new leaves"],
+    "recommended_treatment": ["Consult sugarcane agricultural experts for locally approved management"],
+    "prevention": ["Use healthy setts", "Choose suitable varieties", "Maintain balanced crop nutrition"]
+  },
+  "Sugarcane Grassy shoot": {
+    "crop": "Sugarcane",
+    "type": "disease",
+    "disease_name": "Sugarcane Grassy Shoot Disease",
+    "symptoms": ["Excessive thin shoots", "Grass-like appearance", "Yellowing and stunted growth"],
+    "causes": "Phytoplasma-associated disease spread through infected planting material and insect vectors.",
+    "organic_management": ["Remove infected clumps according to extension guidance", "Monitor surrounding plants", "Maintain field sanitation"],
+    "recommended_treatment": ["There is no reliable curative treatment for infected clumps", "Use healthy planting material"],
+    "prevention": ["Use disease-free setts", "Select resistant varieties where available", "Inspect fields regularly"]
+  },
+  "Sugarcane Healthy Leaves": {
+    "crop": "Sugarcane",
+    "type": "healthy",
+    "disease_name": "Healthy Sugarcane Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced crop nutrition", "Provide suitable irrigation", "Monitor crop growth"],
+    "prevention": ["Use healthy setts", "Maintain field sanitation"]
+  },
+  "Wheat___Brown_Rust": {
+    "crop": "Wheat",
+    "type": "disease",
+    "disease_name": "Wheat Brown Rust",
+    "symptoms": ["Small orange-brown pustules", "Rust-coloured powder on leaves", "Possible premature leaf drying"],
+    "causes": "Fungal disease caused by Puccinia triticina.",
+    "organic_management": ["Monitor crops regularly", "Grow resistant varieties", "Avoid excessive nitrogen"],
+    "recommended_treatment": ["Consult local agricultural experts for approved fungicide recommendations"],
+    "prevention": ["Use resistant varieties", "Follow recommended sowing dates", "Inspect crops during disease-favourable weather"]
+  },
+  "Wheat___Healthy": {
+    "crop": "Wheat",
+    "type": "healthy",
+    "disease_name": "Healthy Wheat Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Follow suitable irrigation schedules", "Monitor crop health"],
+    "prevention": ["Use healthy seed", "Maintain field sanitation"]
+  },
+  "Wheat___Yellow_Rust": {
+    "crop": "Wheat",
+    "type": "disease",
+    "disease_name": "Wheat Yellow Rust",
+    "symptoms": ["Yellow-orange pustules in stripes", "Yellow powder on leaves", "Possible reduced grain yield"],
+    "causes": "Fungal disease caused by Puccinia striiformis f. sp. tritici.",
+    "organic_management": ["Monitor crops frequently", "Use resistant varieties", "Avoid excessive nitrogen"],
+    "recommended_treatment": ["Seek prompt advice from local agricultural experts", "Use only approved fungicide recommendations"],
+    "prevention": ["Grow resistant varieties", "Follow recommended sowing dates", "Inspect fields regularly"]
+  },
+  "healthy_cashew": {
+    "crop": "Cashew",
+    "type": "healthy",
+    "disease_name": "Healthy Cashew Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain orchard hygiene", "Provide balanced nutrition", "Monitor new growth"],
+    "prevention": ["Inspect leaves regularly", "Maintain appropriate irrigation"]
+  },
+  "healthy_cassava": {
+    "crop": "Cassava",
+    "type": "healthy",
+    "disease_name": "Healthy Cassava Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain field sanitation", "Use balanced nutrition", "Monitor plant growth"],
+    "prevention": ["Use healthy cuttings", "Inspect crops regularly"]
+  },
+  "healthy_maize": {
+    "crop": "Maize",
+    "type": "healthy",
+    "disease_name": "Healthy Maize Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Provide suitable irrigation", "Monitor insect populations"],
+    "prevention": ["Use healthy seed", "Maintain field sanitation"]
+  },
+  "healthy_tomato": {
+    "crop": "Tomato",
+    "type": "healthy",
+    "disease_name": "Healthy Tomato Leaf",
+    "symptoms": ["No obvious disease symptoms identified"],
+    "recommendations": ["Maintain balanced nutrition", "Monitor plant health", "Avoid waterlogging"],
+    "prevention": ["Use healthy seedlings", "Maintain good airflow"]
+  },
+  "leaf blight_tomato": {
+    "crop": "Tomato",
+    "type": "disease",
+    "disease_name": "Tomato Leaf Blight",
+    "symptoms": ["Brown leaf lesions", "Leaf drying", "Possible premature leaf drop"],
+    "causes": "Leaf blight can have several fungal or other causes; exact pathogen needs confirmation.",
+    "organic_management": ["Remove infected plant debris", "Improve airflow", "Avoid prolonged leaf wetness"],
+    "recommended_treatment": ["Confirm the pathogen before selecting a treatment", "Follow locally approved agricultural guidance"],
+    "prevention": ["Use healthy seedlings", "Maintain plant spacing", "Inspect plants regularly"]
+  },
+  "septoria leaf spot_tomato": {
+    "crop": "Tomato",
+    "type": "disease",
+    "disease_name": "Tomato Septoria Leaf Spot",
+    "symptoms": ["Small circular leaf spots", "Grey centres with dark margins", "Tiny dark fruiting bodies in lesions", "Lower leaf yellowing"],
+    "causes": "Fungal disease caused by Septoria lycopersici.",
+    "organic_management": ["Remove infected lower leaves where appropriate", "Remove crop debris", "Avoid overhead watering"],
+    "recommended_treatment": ["Consult local horticulture experts for approved fungicide recommendations"],
+    "prevention": ["Rotate crops", "Use healthy seedlings", "Maintain airflow and field sanitation"]
+  }
+}
