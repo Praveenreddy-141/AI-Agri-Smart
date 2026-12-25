@@ -69,16 +69,16 @@ GitHub: [Praveenreddy-141](https://github.com/Praveenreddy-141)
 ## Application Screenshots
 
 ### Home Screen
-![Home Screen](screenshots/home-screen.png)
+![Home Screen](screenshots/home-screen.jpg)
 
 ### AI Plant Doctor
-![AI Plant Doctor](screenshots/plant-doctor.png)
+![AI Plant Doctor](screenshots/plant-doctor.jpg)
 
 ### Plant Disease Analysis
-![Plant Disease Analysis](screenshots/plant-doctor1.png)
+![Plant Disease Analysis](screenshots/plant-doctor1.jpg)
 
 ### AI Plant Assistant
-![AI Plant Assistant](screenshots/plant-ai-assistant.png)
+![AI Plant Assistant](screenshots/plant-ai-assistant.jpg)
 
 ## Backend Setup
 

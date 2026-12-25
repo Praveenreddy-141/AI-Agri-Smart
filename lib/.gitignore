@@ -23,3 +23,9 @@ crop_images/
 # IDE
 .vscode/
 .idea/
+
+backend/.env
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
