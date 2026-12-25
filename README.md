@@ -66,20 +66,41 @@ GitHub: [Praveenreddy-141](https://github.com/Praveenreddy-141)
 
 *This project represents my practical learning and interest in combining mobile development, backend programming and Artificial Intelligence to solve real-world problems in agriculture.*
 
+## Application Screenshots
+
+### Home Screen
+![Home Screen](screenshots/home-screen.png)
+
+### AI Plant Doctor
+![AI Plant Doctor](screenshots/plant-doctor.png)
+
+### Plant Disease Analysis
+![Plant Disease Analysis](screenshots/plant-doctor1.png)
+
+### AI Plant Assistant
+![AI Plant Assistant](screenshots/plant-ai-assistant.png)
+
 ## Backend Setup
 
 The backend uses Python and FastAPI.
 
-### Install dependencies
+### 1. Install Dependencies
 
-Open PowerShell inside the backend folder:
+Open PowerShell in the project folder and run:
 
+```bash
+cd backend
 pip install -r requirements.txt
+```
 
-### Run the backend
+### 2. Run the Backend
 
+```bash
 uvicorn main:app --reload
+```
 
-### API Documentation
+### 3. API Documentation
+
+Once the server is running, open:
 
 http://127.0.0.1:8000/docs
